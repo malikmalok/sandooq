@@ -1,0 +1,5 @@
+-- تسجيل IP + حظر IP من لوحة الإدارة (طُبّق في المشروع مباشرة)
+-- الجداول: sg_submission_ips (IP لكل رسالة) و sg_blocked_ips (الشبكات المحظورة: IPv4=/32 ، IPv6=/64)
+-- الدوال: sg_client_ip, sg_ip_network, submit_suggestion (تفحص الحظر وتسجل IP),
+--         sg_submission_ip_info, sg_block_submission_ip, sg_unblock_ip (للـ admin/manager فقط)
+-- راجع تعريفها الكامل في Supabase > Database > Migrations: sg_ip_logging_and_blocking
